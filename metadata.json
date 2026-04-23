@@ -1,0 +1,8 @@
+{
+  "name": "Emoji Fruit Slasher",
+  "description": "A high-speed fruit slashing game controlled by hand tracking using MediaPipe.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
